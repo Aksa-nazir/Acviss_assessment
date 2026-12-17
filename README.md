@@ -1,9 +1,9 @@
-# LabelScanner
+# Acviss_assessment
 
 Real-time label quality check and auto capture. Swift, UIKit (no SwiftUI or storyboards), AVFoundation, Accelerate, Core Image. No third-party code.
 
 ## Run
-Open `LabelScanner.xcodeproj` in Xcode 16+, pick your signing team, run on an iPhone with iOS 17+ (the simulator has no camera).
+Open `Acviss_assessment.xcodeproj` in Xcode 16+, pick your signing team, run on an iPhone with iOS 17+ (the simulator has no camera).
 
 ## Files
 - `CameraController.swift`: session, controls, ROI mapping, 1 s timer, crop and filters
